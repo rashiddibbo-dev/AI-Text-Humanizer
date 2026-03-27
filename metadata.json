@@ -1,0 +1,5 @@
+{
+  "name": "AI Text Humanizer",
+  "description": "Convert AI-generated text into realistic human writing with customizable tones.",
+  "requestFramePermissions": []
+}
